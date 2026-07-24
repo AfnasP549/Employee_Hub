@@ -1,0 +1,14 @@
+fastapi==0.116.1
+uvicorn[standard]==0.29.0
+sqlalchemy==2.0.30
+alembic==1.13.1
+# PostgreSQL driver used by the `postgresql+psycopg://` SQLAlchemy URL.
+psycopg[binary]
+python-jose[cryptography]==3.3.0
+# Use bcrypt directly; Passlib 1.7.4 is incompatible with bcrypt 5.x.
+bcrypt>=4.0,<6
+python-dotenv==1.0.1
+pydantic[email]==2.11.7
+pydantic-settings==2.10.1
+python-multipart==0.0.9
+pytest==8.2.0
